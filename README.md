@@ -26,6 +26,6 @@ Any static host works. On Vercel: `vercel deploy --prod` from the repository roo
 ## Notes
 
 - The brief form opens the visitor's mail app with a ready message to `CONTACT_EMAIL`
-  in `assets/main.js` (currently `hello@kazarian.co`); change it to the real address.
+  in `assets/main.js`; it does not send anything from the site itself.
 - After changing CSS or JS, bump the `?v=` number on their links in `index.html`
   so browsers load the new files.

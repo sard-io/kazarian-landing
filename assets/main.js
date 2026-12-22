@@ -4,8 +4,8 @@
 
   document.documentElement.classList.add("js");
 
-  /* Where form requests go. Replace with the agency's real address */
-  var CONTACT_EMAIL = "hello@kazarian.co";
+  /* Where form requests go */
+  var CONTACT_EMAIL = "cos@sard.io";
 
   /* Gallery arrows are built before the language snapshot below,
      so their labels switch with the rest of the page */
